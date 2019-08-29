@@ -1,6 +1,6 @@
 # Backend routes
 ## HTML
-* `Get /` `StaticPagesController#root`
+* `Get /` - redirect to `StaticPagesController#root`
 
 ## API Endpoints
 
@@ -18,5 +18,7 @@
 * `GET /api/collections/:categoryName` - get the stock list of a certain category
 
 ### `stocks`
-* `GET /api/stocks` - get stock infomation
-* `POST /api/stocks/:stoakName` - buy/sell a stock
+* `GET /api/stocks` - get all stocks' list
+* `GET /api/stocks/:stockName` - get information of a certain stock
+* `POST /api/stocks/:stockName/:myWatchlistId` - add a stock to my watchlist or remove it from a watchlist
+* `POST /api/stocks/:stockName/:myWatchlistId/:transactionAmount` - buy/sell a stock. If the stock is not in the watchlist, the watchlistId should be filled with `0`
