@@ -1,3 +1,7 @@
+# Backend routes
+## HTML
+* `Get /` `StaticPagesController#root`
+
 ## API Endpoints
 
 ### `session`
