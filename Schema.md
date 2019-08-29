@@ -39,8 +39,24 @@ updated_at | datetime | not null
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
+watchlist_id| integer | not null, indexed, unique
 user_id | integer | not null, indexed, unique
 stock_id | integer | not null, indexed, unique
+created_at | datetime | not null
+updated_at | datetime | not null
+
+* index on `watchlist_id, user_id`, unique: true
+
+## `TODO: figure out how to store watchlist in a database properly`
+
+## `shares`
+
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+user_id | integer | not null, indexed, unique
+stock_id | integer | not null, indexed, unique
+amount| integer | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
