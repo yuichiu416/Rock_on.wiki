@@ -40,14 +40,14 @@ column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 watchlist_id| integer | not null, indexed, unique
-user_id | integer | not null, indexed, unique
-stock_id | integer | not null, indexed, unique
+user_id | integer | not null, indexed 
+stock_id | integer | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* index on `watchlist_id, user_id`, unique: true
+* index on `watchlist_id, user_id, stock_id`, unique: true
 
-## `TODO: figure out how to store watchlist in a database properly`
+## `TODO: figure out how to store watchlists in the database properly`
 
 ## `shares`
 
