@@ -54,8 +54,8 @@ updated_at | datetime | not null
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
-user_id | integer | not null, indexed, unique
-stock_id | integer | not null, indexed, unique
+user_id | integer | not null, indexed
+stock_id | integer | not null, indexed
 amount| integer | not null
 created_at | datetime | not null
 updated_at | datetime | not null
