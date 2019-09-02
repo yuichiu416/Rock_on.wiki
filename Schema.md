@@ -31,7 +31,7 @@ analyst ratings | integer | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* index on `usernnameame`, unique: true
+* index on `name`, unique: true
 * index on `symbol`, unique: true
 
 ## `watchlists`
