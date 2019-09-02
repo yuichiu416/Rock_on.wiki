@@ -11,8 +11,8 @@ username | string | not null, indexed, unique
 email | string | not null, indexed, unique
 password_digest | string | not null
 session_token | string | not null, indexed, unique
-created_at | timestamps | not null
-updated_at | timestamps | not null
+created_at | datetime | not null
+updated_at | datetime | not null
 
 * index on username, unique: true
 * index on email, unique: true
@@ -29,8 +29,8 @@ price | integer | not null
 today | float | not null
 popularity | integer | not null
 analyst ratings | integer | not null
-created_at | timestamps | not null
-updated_at | timestamps | not null
+created_at | datetime | not null
+updated_at | datetime | not null
 
 * index on `name`, unique: true
 * index on `symbol`, unique: true
@@ -41,8 +41,8 @@ column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 user_id | integer | not null, indexed 
-created_at | timestamps | not null
-updated_at | timestamps | not null
+created_at | datetime | not null
+updated_at | datetime | not null
 
 * index on `user_id`, unique: true
 
@@ -53,7 +53,7 @@ column name | data type | details
 user_id | integer | not null, indexed
 stock_id | integer | not null, indexed
 amount| integer | not null
-created_at | timestamps | not null
-updated_at | timestamps | not null
+created_at | datetime | not null
+updated_at | datetime | not null
 
 * index on `user_id, stock_id`, unique: true
