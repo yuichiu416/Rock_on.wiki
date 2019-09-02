@@ -40,13 +40,12 @@ updated_at | timestamps | not null
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
-watchlist_id| integer | not null, indexed, unique
 user_id | integer | not null, indexed 
 stock_id | integer | not null, indexed
 created_at | timestamps | not null
 updated_at | timestamps | not null
 
-* index on `watchlist_id, user_id, stock_id`, unique: true
+* index on `user_id, stock_id`, unique: true
 
 ## `TODO: figure out how to store watchlists in the database properly`
 
