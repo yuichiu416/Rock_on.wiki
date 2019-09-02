@@ -28,7 +28,8 @@ symbol | string | not null, indexed, unique
 price | integer | not null
 today | float | not null
 popularity | integer | not null
-analyst ratings | integer | not null
+analyst_ratings | integer | not null
+in_watchlist | boolean |not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
