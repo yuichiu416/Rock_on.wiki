@@ -41,16 +41,12 @@ column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 user_id | integer | not null, indexed 
-stock_id | integer | not null, indexed
 created_at | timestamps | not null
 updated_at | timestamps | not null
 
-* index on `user_id, stock_id`, unique: true
-
-## `TODO: figure out how to store watchlists in the database properly`
+* index on `user_id`, unique: true
 
 ## `shares`
-
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
