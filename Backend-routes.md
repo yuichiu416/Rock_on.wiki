@@ -1,12 +1,14 @@
 # Backend routes
 ## HTML
-* `Get /` - redirect to `StaticPagesController#root`, display user 
-* `GET account` - display the profile of a certain user (if logged in)
-* `GET account/banking` - display banking component of profile
-* `GET account/history` - display history component of profile
-* `GET account/documents` - display documents component of profile
-* `GET account/freestocks` - display freestocks component of profile
-* `GET account/settings` - display account settings of profile
+* `Get /` - redirect to `StaticPagesController#root`
+
+### `account`
+* `GET /account` - display the profile of a certain user (if logged in)
+* `GET /account/banking` - display banking component of profile
+* `GET /account/history` - display history component of profile
+* `GET /account/documents` - display documents component of profile
+* `GET /account/freestocks` - display freestocks component of profile
+* `GET /account/settings` - display account settings of profile
 
 ## API Endpoints
 
