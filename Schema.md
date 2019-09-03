@@ -29,7 +29,14 @@ price | integer | not null
 today | float | not null
 popularity | integer | not null
 analyst_ratings | integer | not null
-in_watchlist | boolean |not null
+CEO | string | not null
+employees | integer | not null
+headquarters | string | not null
+founded | integer | not null
+market_cap | float | not null
+price-earnings_ratio | float | not null
+dividended_yield | float | not null
+average_volume | float | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
@@ -41,11 +48,12 @@ updated_at | datetime | not null
 column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
-user_id | integer | not null, indexed 
+user_id | integer | not null, indexed
+stock_id |integer |not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* index on `user_id`, unique: true
+* index on `user_id, stock_id`, unique: true
 
 ## `shares`
 column name | data type | details
@@ -58,3 +66,27 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 * index on `user_id, stock_id`, unique: true
+
+## `transactions`
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+user_id | integer | not null, indexed
+stock_id | integer | not null, indexed
+amount| integer | not null
+created_at | datetime | not null
+updated_at | datetime | not null
+
+* index on `user_id, stock_id`
+
+## `portfolio`
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+user_id | integer | not null, indexed
+stocks_and_options | integer | not null
+cash | integer | not null 
+stock_id | integer | not null
+
+## TODO:  You'll probably need a Portfolio table to keep track of the stocks owned by the user
+## Q: where to store avereage cost
