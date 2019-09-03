@@ -9,27 +9,50 @@ Our components or organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`
 * `/`
-  * `ProfileSummary` - total portfolio value
-  * `PopularCollections`
-    * `CategoryItem` - such as *100 Most Popular*, *Technology*
-  * `TopMovers` - top 4 items that changed the most
-  * `WatchlistComponent`
-    * `WatchlistItem` - shows *Name*, *Price*, *Shares* (if applicable) and *Today*
-  * `NewsComponent`
-    * `NewsItem`
+  * `PageContainer`
+    * `ProfileOverviewContainer`
+      * `ProfileOverviewComponent` - shows *total value*, *change*, display in *1D*, *1W*, *1M*, *3M*, *1Y*, *ALL*
+    * `AdComponent` - some random ads by partners
+    * `PopularCollectionsContainer`
+      * `PopularCollections` - top movers
+        * `PopularCollectionItem` - such as *100 Most Popular*, *Technology*
+    * `TopMoversContainer`
+      * `TopMovers` - top 4 items that changed the most
+    * `NewsContainer`
+      * `NewsComponent` - news list
+        * `NewsItem`
+    * `WatchlistContainer`
+      * `WatchlistComponent` - watchlist list
+        * `WatchlistItem` - shows *Name*, *Price*, *Shares* (if applicable) and *Today*
+
 * `/login`
   * `SessionForm`
+
 * `/signup`
   * `SessionForm`
-* `/users/:userId`
-  * `ProfileComponent`
-    * `ProfileSummary` - *Total Portfolio Value*, *Stocks & Options* and *Cash* value
-    * `StocksSummary` - *Name*, *Symbol*, *Shares*, *Price*, *Average Cost*, *Total Return* and *Equity*
-* `/collections/:categoryName`
-  * `StocklistItem` - *Name*, *Symbol*, *Price*, *Today*, *Market Cap*, *Popularity*, *Analyst Ratings*
+
+* `/account`
+  * `ProfileContainer`
+    * `ProfileComponent`
+      * `ProfileSummary` - *Total Portfolio Value*, *Stocks & Options* and *Cash* value
+      * `StocksSummary` - *Name*, *Symbol*, *Shares*, *Price*, *Average Cost*, *Total Return* and *Equity*
+
 * `/stocks/:stockName`
-  * `OwnedStockSummary` if owns any shares
-  * `StockInfoComponent` - ***Your Equity*** (total value), *Cost*, *Today's Return*, *Total Return*. ***Your Average Cost***, *Shares*, *Portfolio Diversity*, *Cash Held for Exercise*.
-  * `NewsComponent`
-    * `NewsItem` - *Title*, *Image*, *Description*, *Views*
-  * `TransactionComponent` - on the right side of the screen, *buy/sell stock*, *Shares number*, *Market Price*, *Estimated Cost*, *Available Buying Power*
+  * `PageContainer`
+    * `OwnedStockSummaryComponent` if owns any shares
+    * `AboutComponent` - ***Your Equity*** (total value), *Cost*, *Today's Return*, *Total Return*. ***Your Average Cost***, *Shares*, *Portfolio Diversity*, *Cash Held for Exercise*.
+    * `CollectionContainer`
+      * `CollectionComponent` - collections list
+        * `CollectionItem` - the collections the stock is in
+    * `NewsContainer`
+      * `NewsComponent`
+        * `NewsItem`
+    * `AnalystRatingsContainer`
+      * `AnalystRatingsComponent` 
+    * `EarningsComponent`
+    * `History Container`
+      * `HistoryComponent`
+    * `PeopleAlsoBoughtContainer`
+      * `PeopleAlsoBoughtComponent`
+    * `TransactionContainer`
+      * `TransactionComponent` - floating on the right side of the screen, *buy/sell stock*, *Shares number*, *Market Price*, *Estimated Cost*, *Available Buying Power*
