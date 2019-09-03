@@ -80,13 +80,5 @@ updated_at | datetime | not null
 * index on `user_id, stock_id`
 
 ## `portfolio`
-column name | data type | details
---- | --- | ---
-`id` | integer | not null, primary key
-user_id | integer | not null, indexed
-stocks_and_options | integer | not null
-cash | integer | not null 
-stock_id | integer | not null
-
-## TODO:  You'll probably need a Portfolio table to keep track of the stocks owned by the user
-## Q: where to store avereage cost
+The information in portfolio can be calculated from other information.
+Will utilize Alpha Vantage API (IEX) later.
