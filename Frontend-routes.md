@@ -1,6 +1,6 @@
 
 # Frontend routes
-Our components or organized as follows:
+Our components are organized as follows:
 * Root
   * App
     * NavBar
